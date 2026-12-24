@@ -347,6 +347,10 @@ use. See [`LICENSE`](LICENSE) for the full disclaimer.
 
 See [`CITATION.cff`](CITATION.cff).
 
+The archived software is on Zenodo:
+[10.5281/zenodo.25615617](https://doi.org/10.5281/zenodo.25615617).
+This DOI always leads to the newest version.
+
 ```bibtex
 @inproceedings{yeddula2026voiceofregulation,
   title     = {From Voice of Regulation to Robust Design Utilizing QFD and Taguchi Methods to Translate P\&ID Requirements into GD\&T Schemes for Process Equipment},
