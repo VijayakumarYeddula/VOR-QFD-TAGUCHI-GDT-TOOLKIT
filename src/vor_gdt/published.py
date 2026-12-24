@@ -16,9 +16,11 @@ from .orthogonal_arrays import get_array
 from .taguchi import main_effects
 
 SOURCE = (
-    "Yeddula, Adurthy, Shaikh, ICCBI-2026 proceedings, pp. 492-499, "
-    "ISBN 979-8-3315-6379-0"
+    "Yeddula, Adurthy, Shaikh, ICCBI-2026 proceedings, pp. 1048-1055 (DVD edition pp. 492-499), "
+    "DOI 10.1109/ICCBI68589.2026.11619911"
 )
+
+# Page numbers in this file's comments are those printed in the DVD edition.
 
 # Table 1 - House of Quality: AIC rankings of engineering characteristics (p. 496).
 TABLE1 = pd.DataFrame(
