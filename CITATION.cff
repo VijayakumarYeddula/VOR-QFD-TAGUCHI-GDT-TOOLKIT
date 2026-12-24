@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this toolkit, please cite both the software and the original paper."
 title: "VoR-QFD-Taguchi-GD&T Toolkit"
 version: 1.0.0
-date-released: 2026-09-27
+date-released: 2026-12-24
 authors:
   - family-names: "Yeddula"
     given-names: "Vijayakumar Reddy"
