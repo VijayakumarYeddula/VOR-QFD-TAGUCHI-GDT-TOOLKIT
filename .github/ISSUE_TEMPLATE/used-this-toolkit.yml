@@ -1,0 +1,28 @@
+name: I used this toolkit
+description: Tell us what you used it for and what worked or did not
+title: "Used: "
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Do not include confidential, employer or customer data.
+  - type: textarea
+    id: use
+    attributes:
+      label: What did you use it for?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened? Please include anything that did not work.
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Your role and type of organization (optional)
+      placeholder: e.g. design engineer, manufacturing company
+  - type: input
+    id: version
+    attributes:
+      label: Version or date downloaded (optional)

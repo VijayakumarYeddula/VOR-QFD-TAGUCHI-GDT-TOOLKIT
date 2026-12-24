@@ -11,7 +11,7 @@ authors:
   - family-names: "Shaikh"
     given-names: "Shahnawaz Shakil"
 license: MIT
-repository-code: "https://github.com/yeddula-research/vor-qfd-taguchi-gdt-toolkit"
+repository-code: "https://github.com/VijayakumarYeddula/VOR-QFD-TAGUCHI-GDT-TOOLKIT"
 preferred-citation:
   type: conference-paper
   title: "From Voice of Regulation to Robust Design Utilizing QFD and Taguchi Methods to Translate P&ID Requirements into GD&T Schemes for Process Equipment"
@@ -22,8 +22,8 @@ preferred-citation:
       given-names: "Durga Bhaskara Raghava Rama Kishor"
     - family-names: "Shaikh"
       given-names: "Shahnawaz Shakil"
-  collection-title: "Proceedings of the 5th International Conference on Computer Networks, Big Data and IoT (ICCBI-2026)"
-  start: 492
-  end: 499
+  collection-title: "2026 5th International Conference on Computer Networks, Big Data and IoT (ICCBI)"
+  start: 1048
+  end: 1055
   year: 2026
-  isbn: "979-8-3315-6379-0"
+  doi: "10.1109/ICCBI68589.2026.11619911"
